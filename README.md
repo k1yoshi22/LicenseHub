@@ -1,11 +1,11 @@
-<div align="center">
+﻿<div align="center">
 
 # LicenseHub — Digital Certificate Management Platform
 
 ### Информационная система управления цифровыми сертификатами
 ### Цифрлық сертификаттарды басқарудың ақпараттық жүйесі
 
-**Командный IT-проект · ЕНУ имени Л. Н. Гумилёва · АЖ-47 · 2026**
+**Командный IT-проект · ЕНУ имени Л. Н. Гумилёва · АЖ-47 и АЖ-49 · 2026**
 
 [![LicenseHub CI](https://github.com/k1yoshi22/LicenseHub/actions/workflows/ci.yml/badge.svg)](https://github.com/k1yoshi22/LicenseHub/actions/workflows/ci.yml)
 [![PM Automation](https://github.com/k1yoshi22/LicenseHub/actions/workflows/pm-report.yml/badge.svg)](https://github.com/k1yoshi22/LicenseHub/actions/workflows/pm-report.yml)
@@ -258,6 +258,7 @@ flowchart TD
 
 [Код](backend/) · [Лабораторные](reports/) · [Issues](https://github.com/k1yoshi22/LicenseHub/issues) · [Actions](https://github.com/k1yoshi22/LicenseHub/actions) · [Презентация защиты](reports/lab15/defense.pptx)
 
-*ЕНУ имени Л. Н. Гумилёва · АЖ-47 · 2026*
+*ЕНУ имени Л. Н. Гумилёва · АЖ-47 и АЖ-49 · 2026*
 
 </div>
+

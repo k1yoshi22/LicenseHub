@@ -1,0 +1,27 @@
+{
+  "source": "scenario; historical GitHub closed issues insufficient for weekly throughput",
+  "N": 10,
+  "runs": 10000,
+  "seed": 42,
+  "percentiles_weeks": {
+    "50": 4,
+    "70": 4,
+    "85": 5,
+    "95": 6
+  },
+  "as_of": "2026-12-04",
+  "scenario_throughput": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    2,
+    3,
+    4,
+    1,
+    5
+  ]
+}

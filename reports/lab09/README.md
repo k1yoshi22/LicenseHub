@@ -30,7 +30,7 @@
 - [`lab09_KK.docx`](lab09_KK.docx)
 - [`lab09_RU.docx`](lab09_RU.docx)
 - [`metrics_scope.md`](metrics_scope.md)
-- [`status_history_template.csv`](status_history_template.csv)
+- [`status_history_observed.csv`](status_history_observed.csv)
 - [`workflow_policy.md`](workflow_policy.md)
 
 ## Источник / Дереккөз

@@ -1,0 +1,10 @@
+services:
+  licensehub:
+    build: .
+    ports:
+      - "127.0.0.1:5050:5000"
+    volumes:
+      - licensehub_data:/data
+    restart: unless-stopped
+volumes:
+  licensehub_data:

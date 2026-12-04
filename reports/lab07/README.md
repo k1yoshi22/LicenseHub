@@ -38,3 +38,4 @@
 - GitHub: https://github.com/k1yoshi22/LicenseHub
 - Issues 15-26: `gh issue list --repo k1yoshi22/LicenseHub --state all --limit 100 --json number,title,createdAt,closedAt,author,assignees`
 - Методические задания: «Управление ИТ-проектами», ЛЗ 7.
+

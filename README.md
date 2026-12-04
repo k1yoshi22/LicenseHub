@@ -1,4 +1,4 @@
-<div align="center">
+﻿<div align="center">
 
 # LicenseHub — платформа управления цифровыми сертификатами
 
@@ -62,7 +62,7 @@
 | **12** | Карточка ИИ-функции, набор оценки, стоимость | [README](reports/lab12/README.md) · [Набор оценки](reports/lab12/evals/) · [Стоимость](reports/lab12/cost.csv) | [RU](reports/lab12/lab12_RU.docx) · [KK](reports/lab12/lab12_KK.docx) |
 | **13** | Автоматизация PM-процесса и верификация | [README](reports/lab13/README.md) · [Workflow](.github/workflows/pm-report.yml) · [Журнал](reports/lab13/verification.md) | [RU](reports/lab13/lab13_RU.docx) · [KK](reports/lab13/lab13_KK.docx) |
 | **14** | WSJF, дашборд руководителя и статус-отчёт | [README](reports/lab14/README.md) · [HTML-дашборд](reports/lab14/dashboard.html) · [WSJF](reports/lab14/wsjf.csv) | [RU](reports/lab14/lab14_RU.docx) · [KK](reports/lab14/lab14_KK.docx) |
-| **15** | Защита, портфолио, извлечённые уроки | [README](reports/lab15/README.md) · [Презентация](reports/lab15/defense.pptx) · [Уроки](reports/lab15/lessons.md) | [RU](reports/lab15/lab15_RU.docx) · [KK](reports/lab15/lab15_KK.docx) |
+| **15** | Защита, портфолио, извлечённые уроки | [README](reports/lab15/README.md) · [Уроки](reports/lab15/lessons.md) | [RU](reports/lab15/lab15_RU.docx) · [KK](reports/lab15/lab15_KK.docx) |
 
 > Отчёты на русском и казахском языках доступны по соответствующим ссылкам в таблице.
 
@@ -245,7 +245,7 @@ flowchart TD
 - **Проверка качества:** [UAT, ЛЗ11](reports/lab11/uat.csv) и [автоматические тесты](tests/test_licensehub.py).
 - **PM-отчёт:** [журнал верификации, ЛЗ13](reports/lab13/verification.md).
 - **Портфель приоритетов:** [WSJF, ЛЗ14](reports/lab14/wsjf.csv) и [HTML-дашборд](reports/lab14/dashboard.html).
-- **Защита:** [презентация PowerPoint, ЛЗ15](reports/lab15/defense.pptx), [извлечённые уроки](reports/lab15/lessons.md).
+- **Защита:** [извлечённые уроки](reports/lab15/lessons.md).
 
 > HTML-дашборд открывается как исходный файл на GitHub. Для интерактивного просмотра следует скачать `dashboard.html` и открыть его локально в браузере.
 
@@ -255,8 +255,9 @@ flowchart TD
 
 **LicenseHub · Информационная система управления цифровыми сертификатами**
 
-[Код](backend/) · [Лабораторные](reports/) · [Issues](https://github.com/k1yoshi22/LicenseHub/issues) · [Actions](https://github.com/k1yoshi22/LicenseHub/actions) · [Презентация защиты](reports/lab15/defense.pptx)
+[Код](backend/) · [Лабораторные](reports/) · [Issues](https://github.com/k1yoshi22/LicenseHub/issues) · [Actions](https://github.com/k1yoshi22/LicenseHub/actions)
 
 *ЕНУ имени Л. Н. Гумилёва · АЖ-47 и АЖ-49 · 2026*
 
 </div>
+

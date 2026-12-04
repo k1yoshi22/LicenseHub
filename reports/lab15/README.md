@@ -1,4 +1,4 @@
-# Лабораторная №15 / №15 зертханалық жұмыс
+﻿# Лабораторная №15 / №15 зертханалық жұмыс
 
 **LicenseHub · Team Lead · diasaimanov-collab · 04.12.2026**
 
@@ -74,7 +74,6 @@ LicenseHub цифрлық сертификаттарды басқаруға ар
 [Отчёт RU](lab15_RU.docx) · [Есеп KK](lab15_KK.docx)
 
 ## Материалы / Материалдар
-- [defense.pptx](defense.pptx)
 - [lab15_KK.docx](lab15_KK.docx)
 - [lab15_RU.docx](lab15_RU.docx)
 - [lessons.md](lessons.md)

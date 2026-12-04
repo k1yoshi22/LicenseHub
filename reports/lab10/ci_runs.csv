@@ -1,0 +1,6 @@
+﻿run,status,duration_s,detail
+1,Failure,25,Trivy: отсутствующий тег
+2,Failure,18,setup-trivy: отсутствующий тег
+3,Failure,40,Dockerfile отсутствовал
+4,Failure,48,curl: connection reset
+5,Success,48,check 17s; security 21s; staging 22s

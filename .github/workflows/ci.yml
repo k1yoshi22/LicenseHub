@@ -1,0 +1,56 @@
+name: LicenseHub CI
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13'
+      - run: pip install -r backend/requirements.txt pytest pytest-cov ruff
+      - run: ruff check tests --select E9,F63,F7,F82
+      - run: python -m pytest tests -v --junitxml=results.xml --cov=backend --cov-report=term --cov-report=xml
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: test-results
+          path: |
+            results.xml
+            coverage.xml
+      - run: git archive --format=zip HEAD -o source.zip
+      - uses: actions/upload-artifact@v4
+        with:
+          name: source
+          path: source.zip
+  security:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: aquasecurity/trivy-action@0.30.0
+        with:
+          scan-type: fs
+          scan-ref: backend
+          severity: HIGH,CRITICAL
+          exit-code: '1'
+  staging:
+    if: github.event_name != 'pull_request'
+    needs: [check, security]
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - run: docker build -f reports/lab10/Dockerfile -t licensehub-ci .
+      - run: |
+          docker run -d --name licensehub-ci -p 127.0.0.1:5000:5000 licensehub-ci
+          curl --retry 15 --retry-connrefused --retry-delay 2 -fsS http://127.0.0.1:5000/health
+      - if: always()
+        run: docker logs licensehub-ci || true

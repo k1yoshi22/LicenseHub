@@ -1,0 +1,13 @@
+instance/
+.venv/
+__pycache__/
+.pytest_cache/
+.env
+
+smtp.env
+
+*.db
+*.sqlite*
+*.pem
+*.key
+secret

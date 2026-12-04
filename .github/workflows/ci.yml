@@ -51,8 +51,9 @@ jobs:
       - run: docker build -f reports/lab10/Dockerfile -t licensehub-ci .
       - run: |
           docker run -d --name licensehub-ci -p 127.0.0.1:5000:5000 licensehub-ci
-          curl --retry 15 --retry-connrefused --retry-delay 2 -fsS http://127.0.0.1:5000/health
+          curl --retry 30 --retry-all-errors --retry-delay 2 --max-time 5 -fsS http://127.0.0.1:5000/health || { docker logs licensehub-ci; exit 1; }
       - if: always()
         run: docker logs licensehub-ci || true
+
 
 

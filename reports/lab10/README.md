@@ -4,11 +4,40 @@
 
 Проект / Жоба: **LicenseHub** — система управления цифровыми сертификатами / цифрлық сертификаттарды басқару жүйесі.
 
+## Обзор / Шолу
+
+> **CI/CD и релиз / CI/CD және релиз**
+>
+> 48 секунд · 3 успешных jobs · 2 артефакта
+
+### Схема / Сызба
+
+Проверки выполняются перед выпуском
+
+```mermaid
+flowchart TD
+ A[Push] --> B[Lint and tests]
+ A --> C[Trivy]
+ B --> D[Docker and health]
+ C --> D
+ D --> E[Artifacts]
+```
+
+### Показатели / Көрсеткіштер
+
+Длительность jobs, секунды / секунд
+
+| Показатель / Көрсеткіш | Значение / Мәні | График / График |
+| --- | ---: | --- |
+| check | 17 | ███████████████ |
+| security | 21 | ███████████████████ |
+| staging | 22 | ████████████████████ |
+
 ## Русский
 
-№10. CI/CD, DORA и релиз
+### CI/CD, DORA и релиз
 
-LicenseHub — QA/Security — faizabaidulla
+**Ответственный / Жауапты:** `faizabaidulla` · QA/Security
 
 Конвейер включает Ruff, pytest, покрытие, Trivy, архив и Docker /health.
 
@@ -32,9 +61,9 @@ DORA: сценарий 8 поставок за 28 дней; 2 в неделю, 1
 
 ## Қазақша
 
-№10. CI/CD, DORA және релиз
+### CI/CD, DORA және релиз
 
-LicenseHub — QA/Security — faizabaidulla
+**Ответственный / Жауапты:** `faizabaidulla` · QA/Security
 
 Конвейер Ruff, pytest, қамту, Trivy, архив және Docker /health тексерістерін қамтиды.
 

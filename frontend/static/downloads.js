@@ -1,0 +1,1 @@
+document.querySelectorAll('[data-save]').forEach(b=>b.onclick=()=>{const u=URL.createObjectURL(new Blob([document.getElementById(b.dataset.save).value],{type:'application/octet-stream'}));const a=document.createElement('a');a.href=u;a.download=b.dataset.filename;a.click();setTimeout(()=>URL.revokeObjectURL(u),1000)});

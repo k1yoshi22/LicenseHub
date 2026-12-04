@@ -1,0 +1,57 @@
+{
+  "system": "LicenseHub",
+  "actors": [
+    "Client",
+    "Admin",
+    "Groq API"
+  ],
+  "trust_boundaries": [
+    "Browser/Internet -> Flask",
+    "Flask -> SQLite",
+    "Flask -> Groq API"
+  ],
+  "stride": [
+    {
+      "category": "S",
+      "component": "Browser - Flask - SQLite",
+      "threat": "Подмена сессии пользователя",
+      "mitigation": "Secure cookie; CSRF и серверная проверка",
+      "status": "design analysis; not a scanner finding"
+    },
+    {
+      "category": "T",
+      "component": "Browser - Flask - SQLite",
+      "threat": "Изменение полей заявки до отправки",
+      "mitigation": "Валидация на Flask; запрет подмены владельца",
+      "status": "design analysis; not a scanner finding"
+    },
+    {
+      "category": "R",
+      "component": "Browser - Flask - SQLite",
+      "threat": "Отрицание операций скачивания",
+      "mitigation": "Журнал событий с датой и actor ID",
+      "status": "design analysis; not a scanner finding"
+    },
+    {
+      "category": "I",
+      "component": "Browser - Flask - SQLite",
+      "threat": "Раскрытие ключа или CSR",
+      "mitigation": "Контроль доступа; исключение .key/.pem из Git",
+      "status": "design analysis; not a scanner finding"
+    },
+    {
+      "category": "D",
+      "component": "Browser - Flask - SQLite",
+      "threat": "Массовые запросы на Inspector",
+      "mitigation": "Rate limiting; тайм-ауты и лимиты размера",
+      "status": "design analysis; not a scanner finding"
+    },
+    {
+      "category": "E",
+      "component": "Browser - Flask - SQLite",
+      "threat": "Клиент обходит admin-only маршрут",
+      "mitigation": "Проверка роли на сервере до выполнения",
+      "status": "design analysis; not a scanner finding"
+    }
+  ]
+}

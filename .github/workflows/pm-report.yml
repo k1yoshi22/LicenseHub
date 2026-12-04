@@ -1,0 +1,56 @@
+name: PM Automation - LicenseHub
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '0 4 * * 1'
+permissions:
+  contents: read
+  issues: read
+jobs:
+  project-report:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Collect GitHub Issues
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          mkdir -p pm-report
+          gh issue list --repo "${{ github.repository }}" --state all --limit 1000 --json number,title,state,assignees,createdAt,closedAt > pm-report/issues.json
+      - name: Generate project dashboard
+        run: |
+          python - <<'PY'
+          import json, os, html
+          from pathlib import Path
+          from collections import Counter
+          p = Path('pm-report')
+          issues = json.loads((p/'issues.json').read_text())
+          total = len(issues)
+          closed = sum(i['state']=='CLOSED' for i in issues)
+          rate = 100*closed/total if total else 0
+          owners, done = Counter(), Counter()
+          for i in issues:
+              for a in i['assignees'] or [{'login':'Unassigned'}]:
+                  name = a['login']
+                  owners[name] += 1
+                  done[name] += int(i['state']=='CLOSED')
+          lines = ['# LicenseHub - Project Status', '', f'Total: {total} | Closed: {closed} | Open: {total-closed} | Completion: {rate:.2f}%', '', '| Member | Assigned | Closed | Progress |', '|---|---:|---:|---:|']
+          height = 130+len(owners)*52
+          svg = [f'<svg xmlns="http://www.w3.org/2000/svg" width="800" height="{height}">', f'<rect width="800" height="{height}" rx="12" fill="#111827"/>', '<text x="30" y="35" fill="white" font-size="22">LicenseHub - Team Progress</text>']
+          maximum = max(owners.values(), default=1)
+          for idx, (name, count) in enumerate(owners.most_common()):
+              lines.append(f'| {name} | {count} | {done[name]} | {100*done[name]/count:.2f}% |')
+              y = 65+idx*52
+              svg.extend([f'<text x="30" y="{y+19}" fill="white" font-size="15">{html.escape(name)}</text>', f'<rect x="240" y="{y}" width="{count/maximum*420}" height="26" rx="5" fill="#374151"/>', f'<rect x="240" y="{y}" width="{done[name]/maximum*420}" height="26" rx="5" fill="#22c55e"/>', f'<text x="680" y="{y+19}" fill="white" font-size="15">{done[name]}/{count}</text>'])
+          svg.extend([f'<text x="30" y="{height-20}" fill="#22c55e" font-size="20">Overall completion: {rate:.2f}%</text>', '</svg>'])
+          report = '\n'.join(lines)+'\n'
+          (p/'report.md').write_text(report, encoding='utf-8')
+          (p/'dashboard.svg').write_text('\n'.join(svg), encoding='utf-8')
+          with open(os.environ['GITHUB_STEP_SUMMARY'], 'a', encoding='utf-8') as f:
+              f.write(report)
+          print(report)
+          PY
+      - name: Upload PM report
+        uses: actions/upload-artifact@v4
+        with:
+          name: LicenseHub-PM-Report
+          path: pm-report/

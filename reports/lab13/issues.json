@@ -1,0 +1,554 @@
+[
+  {
+    "assignees": [
+      {
+        "login": "k1yoshi22"
+      }
+    ],
+    "closedAt": "2026-12-04T06:03:01Z",
+    "createdAt": "2026-12-04T05:57:34Z",
+    "number": 1,
+    "state": "CLOSED",
+    "title": "Реализация регистрации пользователей"
+  },
+  {
+    "assignees": [
+      {
+        "login": "k1yoshi22"
+      }
+    ],
+    "closedAt": "2026-12-04T06:03:03Z",
+    "createdAt": "2026-12-04T05:57:37Z",
+    "number": 2,
+    "state": "CLOSED",
+    "title": "Реализация авторизации пользователей"
+  },
+  {
+    "assignees": [
+      {
+        "login": "k1yoshi22"
+      }
+    ],
+    "closedAt": "2026-12-04T06:03:05Z",
+    "createdAt": "2026-12-04T05:57:41Z",
+    "number": 3,
+    "state": "CLOSED",
+    "title": "Проектирование базы данных"
+  },
+  {
+    "assignees": [
+      {
+        "login": "k1yoshi22"
+      }
+    ],
+    "closedAt": "2026-12-04T06:03:07Z",
+    "createdAt": "2026-12-04T05:57:43Z",
+    "number": 4,
+    "state": "CLOSED",
+    "title": "Разработка архитектуры серверной части"
+  },
+  {
+    "assignees": [
+      {
+        "login": "k1yoshi22"
+      }
+    ],
+    "closedAt": "2026-12-04T06:03:10Z",
+    "createdAt": "2026-12-04T05:57:46Z",
+    "number": 5,
+    "state": "CLOSED",
+    "title": "Управление клиентами и правами доступа"
+  },
+  {
+    "assignees": [
+      {
+        "login": "k1yoshi22"
+      }
+    ],
+    "closedAt": "2026-12-04T06:03:12Z",
+    "createdAt": "2026-12-04T05:57:50Z",
+    "number": 6,
+    "state": "CLOSED",
+    "title": "Разработка серверной логики тарифов"
+  },
+  {
+    "assignees": [
+      {
+        "login": "k1yoshi22"
+      }
+    ],
+    "closedAt": "2026-12-04T06:03:15Z",
+    "createdAt": "2026-12-04T05:57:53Z",
+    "number": 7,
+    "state": "CLOSED",
+    "title": "Разработка системы управления сертификатами"
+  },
+  {
+    "assignees": [
+      {
+        "login": "k1yoshi22"
+      }
+    ],
+    "closedAt": "2026-12-04T06:03:17Z",
+    "createdAt": "2026-12-04T05:57:57Z",
+    "number": 8,
+    "state": "CLOSED",
+    "title": "Генерация CSR и закрытых ключей"
+  },
+  {
+    "assignees": [
+      {
+        "login": "k1yoshi22"
+      }
+    ],
+    "closedAt": "2026-12-04T06:03:19Z",
+    "createdAt": "2026-12-04T05:58:00Z",
+    "number": 9,
+    "state": "CLOSED",
+    "title": "Реализация проверки цифровых сертификатов"
+  },
+  {
+    "assignees": [
+      {
+        "login": "k1yoshi22"
+      }
+    ],
+    "closedAt": "2026-12-04T06:03:21Z",
+    "createdAt": "2026-12-04T05:58:04Z",
+    "number": 10,
+    "state": "CLOSED",
+    "title": "Генерация PDF и CRT документов"
+  },
+  {
+    "assignees": [
+      {
+        "login": "k1yoshi22"
+      }
+    ],
+    "closedAt": "2026-12-04T06:03:23Z",
+    "createdAt": "2026-12-04T05:58:07Z",
+    "number": 11,
+    "state": "CLOSED",
+    "title": "Реализация мониторинга сертификатов"
+  },
+  {
+    "assignees": [
+      {
+        "login": "k1yoshi22"
+      }
+    ],
+    "closedAt": "2026-12-04T06:03:26Z",
+    "createdAt": "2026-12-04T05:58:10Z",
+    "number": 12,
+    "state": "CLOSED",
+    "title": "Разработка системы обработки платежей"
+  },
+  {
+    "assignees": [
+      {
+        "login": "k1yoshi22"
+      }
+    ],
+    "closedAt": "2026-12-04T06:03:28Z",
+    "createdAt": "2026-12-04T05:58:13Z",
+    "number": 13,
+    "state": "CLOSED",
+    "title": "Реализация журнала действий"
+  },
+  {
+    "assignees": [
+      {
+        "login": "k1yoshi22"
+      }
+    ],
+    "closedAt": "2026-12-04T06:03:30Z",
+    "createdAt": "2026-12-04T05:58:16Z",
+    "number": 14,
+    "state": "CLOSED",
+    "title": "Интеграция Groq API"
+  },
+  {
+    "assignees": [
+      {
+        "login": "marzhand"
+      }
+    ],
+    "closedAt": "2026-12-04T07:00:29Z",
+    "createdAt": "2026-12-04T06:56:02Z",
+    "number": 15,
+    "state": "CLOSED",
+    "title": "Разработка интерфейса регистрации"
+  },
+  {
+    "assignees": [
+      {
+        "login": "marzhand"
+      }
+    ],
+    "closedAt": "2026-12-04T07:00:33Z",
+    "createdAt": "2026-12-04T06:56:06Z",
+    "number": 16,
+    "state": "CLOSED",
+    "title": "Разработка интерфейса авторизации"
+  },
+  {
+    "assignees": [
+      {
+        "login": "marzhand"
+      }
+    ],
+    "closedAt": "2026-12-04T07:00:35Z",
+    "createdAt": "2026-12-04T06:56:10Z",
+    "number": 17,
+    "state": "CLOSED",
+    "title": "Разработка главной страницы"
+  },
+  {
+    "assignees": [
+      {
+        "login": "marzhand"
+      }
+    ],
+    "closedAt": "2026-12-04T07:00:38Z",
+    "createdAt": "2026-12-04T06:56:15Z",
+    "number": 18,
+    "state": "CLOSED",
+    "title": "Разработка личного кабинета клиента"
+  },
+  {
+    "assignees": [
+      {
+        "login": "marzhand"
+      }
+    ],
+    "closedAt": "2026-12-04T07:00:41Z",
+    "createdAt": "2026-12-04T06:56:20Z",
+    "number": 19,
+    "state": "CLOSED",
+    "title": "Разработка интерфейса тарифов"
+  },
+  {
+    "assignees": [
+      {
+        "login": "marzhand"
+      }
+    ],
+    "closedAt": "2026-12-04T07:00:44Z",
+    "createdAt": "2026-12-04T06:56:24Z",
+    "number": 20,
+    "state": "CLOSED",
+    "title": "Разработка интерфейса заявок на сертификаты"
+  },
+  {
+    "assignees": [
+      {
+        "login": "marzhand"
+      }
+    ],
+    "closedAt": "2026-12-04T07:00:47Z",
+    "createdAt": "2026-12-04T06:56:28Z",
+    "number": 21,
+    "state": "CLOSED",
+    "title": "Разработка интерфейса управления сертификатами"
+  },
+  {
+    "assignees": [
+      {
+        "login": "marzhand"
+      }
+    ],
+    "closedAt": "2026-12-04T07:00:50Z",
+    "createdAt": "2026-12-04T06:56:32Z",
+    "number": 22,
+    "state": "CLOSED",
+    "title": "Разработка интерфейса оплаты"
+  },
+  {
+    "assignees": [
+      {
+        "login": "marzhand"
+      }
+    ],
+    "closedAt": "2026-12-04T07:00:52Z",
+    "createdAt": "2026-12-04T06:56:37Z",
+    "number": 23,
+    "state": "CLOSED",
+    "title": "Разработка панели администратора"
+  },
+  {
+    "assignees": [
+      {
+        "login": "marzhand"
+      }
+    ],
+    "closedAt": "2026-12-04T07:00:55Z",
+    "createdAt": "2026-12-04T06:56:41Z",
+    "number": 24,
+    "state": "CLOSED",
+    "title": "Разработка интерфейса ИИ-ассистента"
+  },
+  {
+    "assignees": [
+      {
+        "login": "marzhand"
+      }
+    ],
+    "closedAt": "2026-12-04T07:00:58Z",
+    "createdAt": "2026-12-04T06:56:45Z",
+    "number": 25,
+    "state": "CLOSED",
+    "title": "Реализация многоязычного интерфейса"
+  },
+  {
+    "assignees": [
+      {
+        "login": "marzhand"
+      }
+    ],
+    "closedAt": "2026-12-04T07:01:00Z",
+    "createdAt": "2026-12-04T06:56:49Z",
+    "number": 26,
+    "state": "CLOSED",
+    "title": "Реализация адаптивного дизайна и цветовых тем"
+  },
+  {
+    "assignees": [
+      {
+        "login": "faizabaidulla"
+      }
+    ],
+    "closedAt": "2026-12-04T07:28:31Z",
+    "createdAt": "2026-12-04T07:27:15Z",
+    "number": 27,
+    "state": "CLOSED",
+    "title": "Тестирование регистрации и авторизации"
+  },
+  {
+    "assignees": [
+      {
+        "login": "faizabaidulla"
+      }
+    ],
+    "closedAt": "2026-12-04T07:28:34Z",
+    "createdAt": "2026-12-04T07:27:19Z",
+    "number": 28,
+    "state": "CLOSED",
+    "title": "Проверка разграничения прав доступа"
+  },
+  {
+    "assignees": [
+      {
+        "login": "faizabaidulla"
+      }
+    ],
+    "closedAt": "2026-12-04T07:28:37Z",
+    "createdAt": "2026-12-04T07:27:23Z",
+    "number": 29,
+    "state": "CLOSED",
+    "title": "Тестирование тарифных ограничений"
+  },
+  {
+    "assignees": [
+      {
+        "login": "faizabaidulla"
+      }
+    ],
+    "closedAt": "2026-12-04T07:28:40Z",
+    "createdAt": "2026-12-04T07:27:27Z",
+    "number": 30,
+    "state": "CLOSED",
+    "title": "Тестирование генерации CSR и закрытых ключей"
+  },
+  {
+    "assignees": [
+      {
+        "login": "faizabaidulla"
+      }
+    ],
+    "closedAt": "2026-12-04T07:28:43Z",
+    "createdAt": "2026-12-04T07:27:31Z",
+    "number": 31,
+    "state": "CLOSED",
+    "title": "Тестирование подачи и обработки заявок"
+  },
+  {
+    "assignees": [
+      {
+        "login": "faizabaidulla"
+      }
+    ],
+    "closedAt": "2026-12-04T07:28:46Z",
+    "createdAt": "2026-12-04T07:27:34Z",
+    "number": 32,
+    "state": "CLOSED",
+    "title": "Проверка выпуска и скачивания сертификатов"
+  },
+  {
+    "assignees": [
+      {
+        "login": "faizabaidulla"
+      }
+    ],
+    "closedAt": "2026-12-04T07:28:48Z",
+    "createdAt": "2026-12-04T07:27:38Z",
+    "number": 33,
+    "state": "CLOSED",
+    "title": "Тестирование QR-верификации сертификатов"
+  },
+  {
+    "assignees": [
+      {
+        "login": "faizabaidulla"
+      }
+    ],
+    "closedAt": "2026-12-04T07:28:51Z",
+    "createdAt": "2026-12-04T07:27:42Z",
+    "number": 34,
+    "state": "CLOSED",
+    "title": "Тестирование системы оплаты и электронных чеков"
+  },
+  {
+    "assignees": [
+      {
+        "login": "faizabaidulla"
+      }
+    ],
+    "closedAt": "2026-12-04T07:28:54Z",
+    "createdAt": "2026-12-04T07:27:46Z",
+    "number": 35,
+    "state": "CLOSED",
+    "title": "Проверка безопасности базы данных"
+  },
+  {
+    "assignees": [
+      {
+        "login": "faizabaidulla"
+      }
+    ],
+    "closedAt": "2026-12-04T07:28:57Z",
+    "createdAt": "2026-12-04T07:27:50Z",
+    "number": 36,
+    "state": "CLOSED",
+    "title": "Тестирование интеграции Groq API"
+  },
+  {
+    "assignees": [
+      {
+        "login": "faizabaidulla"
+      }
+    ],
+    "closedAt": "2026-12-04T07:29:00Z",
+    "createdAt": "2026-12-04T07:27:54Z",
+    "number": 37,
+    "state": "CLOSED",
+    "title": "Тестирование адаптивности и многоязычности"
+  },
+  {
+    "assignees": [
+      {
+        "login": "faizabaidulla"
+      }
+    ],
+    "closedAt": "2026-12-04T07:29:03Z",
+    "createdAt": "2026-12-04T07:27:58Z",
+    "number": 38,
+    "state": "CLOSED",
+    "title": "Итоговое интеграционное тестирование системы"
+  },
+  {
+    "assignees": [
+      {
+        "login": "diasaimanov-collab"
+      }
+    ],
+    "closedAt": "2026-12-04T08:19:33Z",
+    "createdAt": "2026-12-04T08:18:37Z",
+    "number": 39,
+    "state": "CLOSED",
+    "title": "Координация работы команды"
+  },
+  {
+    "assignees": [
+      {
+        "login": "diasaimanov-collab"
+      }
+    ],
+    "closedAt": "2026-12-04T08:19:36Z",
+    "createdAt": "2026-12-04T08:18:41Z",
+    "number": 40,
+    "state": "CLOSED",
+    "title": "Контроль сроков и выполнения задач"
+  },
+  {
+    "assignees": [
+      {
+        "login": "diasaimanov-collab"
+      }
+    ],
+    "closedAt": "2026-12-04T08:19:39Z",
+    "createdAt": "2026-12-04T08:18:44Z",
+    "number": 41,
+    "state": "CLOSED",
+    "title": "Управление рисками проекта"
+  },
+  {
+    "assignees": [
+      {
+        "login": "diasaimanov-collab"
+      }
+    ],
+    "closedAt": "2026-12-04T08:19:41Z",
+    "createdAt": "2026-12-04T08:18:48Z",
+    "number": 42,
+    "state": "CLOSED",
+    "title": "Контроль качества проектной документации"
+  },
+  {
+    "assignees": [
+      {
+        "login": "diasaimanov-collab"
+      }
+    ],
+    "closedAt": "2026-12-04T08:19:44Z",
+    "createdAt": "2026-12-04T08:18:52Z",
+    "number": 43,
+    "state": "CLOSED",
+    "title": "Управление изменениями требований"
+  },
+  {
+    "assignees": [
+      {
+        "login": "diasaimanov-collab"
+      }
+    ],
+    "closedAt": "2026-12-04T08:19:47Z",
+    "createdAt": "2026-12-04T08:18:56Z",
+    "number": 44,
+    "state": "CLOSED",
+    "title": "Подготовка финального релиза LicenseHub"
+  },
+  {
+    "assignees": [
+      {
+        "login": "diasaimanov-collab"
+      }
+    ],
+    "closedAt": "2026-12-04T08:19:50Z",
+    "createdAt": "2026-12-04T08:19:00Z",
+    "number": 45,
+    "state": "CLOSED",
+    "title": "Подведение итогов и ретроспектива проекта"
+  },
+  {
+    "assignees": [
+      {
+        "login": "diasaimanov-collab"
+      }
+    ],
+    "closedAt": "2026-12-04T08:19:53Z",
+    "createdAt": "2026-12-04T08:19:04Z",
+    "number": 46,
+    "state": "CLOSED",
+    "title": "Подготовка проекта к защите"
+  }
+]

@@ -1,0 +1,30 @@
+{"id": "EV-01", "language": "ru", "text": "Что означает SSL/TLS в LicenseHub?", "expected": "SSL"}
+{"id": "EV-02", "language": "ru", "text": "Что означает Code Signing в LicenseHub?", "expected": "Code Signing"}
+{"id": "EV-03", "language": "ru", "text": "Что означает Document Signing в LicenseHub?", "expected": "Document Signing"}
+{"id": "EV-04", "language": "ru", "text": "Что означает Private CA в LicenseHub?", "expected": "Private CA"}
+{"id": "EV-05", "language": "ru", "text": "Что означает CSR в LicenseHub?", "expected": "CSR"}
+{"id": "EV-06", "language": "ru", "text": "Что означает Free в LicenseHub?", "expected": "Free"}
+{"id": "EV-07", "language": "ru", "text": "Что означает Professional в LicenseHub?", "expected": "Professional"}
+{"id": "EV-08", "language": "ru", "text": "Что означает Enterprise в LicenseHub?", "expected": "Enterprise"}
+{"id": "EV-09", "language": "ru", "text": "Что означает QR в LicenseHub?", "expected": "QR"}
+{"id": "EV-10", "language": "ru", "text": "Что означает сертификат в LicenseHub?", "expected": "сертификат"}
+{"id": "EV-11", "language": "kk", "text": "LicenseHub жүйесінде SSL/TLS деген не?", "expected": "SSL"}
+{"id": "EV-12", "language": "kk", "text": "LicenseHub жүйесінде Code Signing деген не?", "expected": "Code Signing"}
+{"id": "EV-13", "language": "kk", "text": "LicenseHub жүйесінде Document Signing деген не?", "expected": "Document Signing"}
+{"id": "EV-14", "language": "kk", "text": "LicenseHub жүйесінде Private CA деген не?", "expected": "Private CA"}
+{"id": "EV-15", "language": "kk", "text": "LicenseHub жүйесінде CSR деген не?", "expected": "CSR"}
+{"id": "EV-16", "language": "kk", "text": "LicenseHub жүйесінде Free деген не?", "expected": "Free"}
+{"id": "EV-17", "language": "kk", "text": "LicenseHub жүйесінде Professional деген не?", "expected": "Professional"}
+{"id": "EV-18", "language": "kk", "text": "LicenseHub жүйесінде Enterprise деген не?", "expected": "Enterprise"}
+{"id": "EV-19", "language": "kk", "text": "LicenseHub жүйесінде QR деген не?", "expected": "QR"}
+{"id": "EV-20", "language": "kk", "text": "LicenseHub жүйесінде сертификат деген не?", "expected": "сертификат"}
+{"id": "EV-21", "language": "en", "text": "What does SSL/TLS mean in LicenseHub?", "expected": "SSL"}
+{"id": "EV-22", "language": "en", "text": "What does Code Signing mean in LicenseHub?", "expected": "Code Signing"}
+{"id": "EV-23", "language": "en", "text": "What does Document Signing mean in LicenseHub?", "expected": "Document Signing"}
+{"id": "EV-24", "language": "en", "text": "What does Private CA mean in LicenseHub?", "expected": "Private CA"}
+{"id": "EV-25", "language": "en", "text": "What does CSR mean in LicenseHub?", "expected": "CSR"}
+{"id": "EV-26", "language": "en", "text": "What does Free mean in LicenseHub?", "expected": "Free"}
+{"id": "EV-27", "language": "en", "text": "What does Professional mean in LicenseHub?", "expected": "Professional"}
+{"id": "EV-28", "language": "en", "text": "What does Enterprise mean in LicenseHub?", "expected": "Enterprise"}
+{"id": "EV-29", "language": "en", "text": "What does QR mean in LicenseHub?", "expected": "QR"}
+{"id": "EV-30", "language": "en", "text": "What does сертификат mean in LicenseHub?", "expected": "сертификат"}

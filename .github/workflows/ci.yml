@@ -1,4 +1,4 @@
-name: LicenseHub CI
+﻿name: LicenseHub CI
 on:
   push:
     branches: [main]
@@ -35,7 +35,7 @@ jobs:
     timeout-minutes: 10
     steps:
       - uses: actions/checkout@v4
-      - uses: aquasecurity/trivy-action@0.30.0
+      - uses: aquasecurity/trivy-action@v0.30.0
         with:
           scan-type: fs
           scan-ref: backend
@@ -54,3 +54,4 @@ jobs:
           curl --retry 15 --retry-connrefused --retry-delay 2 -fsS http://127.0.0.1:5000/health
       - if: always()
         run: docker logs licensehub-ci || true
+
